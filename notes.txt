@@ -1,0 +1,4 @@
+fix sprite sheet
+should not be able to "face off" own pieces
+if king does quantum move to get out of check opponent automatically wins
+everytime you close the program it re opens
